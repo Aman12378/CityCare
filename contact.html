@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Support & Issue Tracker | CityCare</title>
+    <meta name="description" content="Contact CityCare municipal support, submit citizen feedback, report civic issues, or track complaint resolution status online.">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+    <!-- SITE HEADER -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="brand-logo">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M3 21h18"></path><path d="M5 21V7l7-4 7 4v14"></path>
+                </svg>
+                <span>CityCare</span>
+                <span class="tag">Portal</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="emergency.html">Emergency</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="transport.html">Transport</a></li>
+                    <li><a href="announcements.html">Announcements</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" title="Switch Theme">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <a href="#track-status" class="btn btn-primary btn-sm">Track Complaint</a>
+                <button class="mobile-menu-toggle" aria-expanded="false">&#9776;</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" style="background: linear-gradient(135deg, #1e40af 0%, #0f172a 100%);">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="badge badge-info mb-3">24/7 Citizen Helpdesk</span>
+                <h1>Contact Us & <span>Issue Tracker</span></h1>
+                <p>Have questions, grievances, or civic complaints? Submit your feedback or track the real-time resolution status of an existing ticket.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- COMPLAINT TRACKER WIDGET SECTION -->
+        <section id="track-status" class="reveal">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="section-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    </div>
+                    <div>
+                        <h2>Track Complaint Status</h2>
+                        <p>Enter your 8-digit tracking reference (e.g., CC-482910)</p>
+                    </div>
+                </div>
+            </div>
+
+            <form id="trackerForm" style="display: flex; gap: 12px; flex-direction: row; flex-wrap: wrap;">
+                <input type="text" id="trackId" placeholder="Enter Tracking Ref (e.g. CC-482910)" required style="flex: 1; min-width: 260px;">
+                <button type="submit" class="btn btn-primary">Check Progress</button>
+            </form>
+
+            <div id="trackerResult" style="margin-top: 24px;"></div>
+        </section>
+
+        <!-- CITIZEN CONTACT & COMPLAINT FORM -->
+        <section id="contact-form-section" class="reveal">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="section-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    </div>
+                    <div>
+                        <h2>Report an Issue or Send Inquiry</h2>
+                        <p>Fill out the form below to reach the appropriate municipal department</p>
+                    </div>
+                </div>
+            </div>
+
+            <form id="citizenContactForm">
+                <fieldset>
+                    <legend>Contact Details</legend>
+                    <div class="grid grid-2" style="margin-top: 12px;">
+                        <div class="form-group">
+                            <label for="c-name">Full Name *</label>
+                            <input type="text" id="c-name" required placeholder="Your Full Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="c-email">Email Address *</label>
+                            <input type="email" id="c-email" required placeholder="name@example.com">
+                        </div>
+                    </div>
+                    <div class="grid grid-2">
+                        <div class="form-group">
+                            <label for="c-phone">Phone Number</label>
+                            <input type="text" id="c-phone" placeholder="Mobile Number">
+                        </div>
+                        <div class="form-group">
+                            <label for="c-ward">City Ward / Sector</label>
+                            <select id="c-ward">
+                                <option value="18">Sector 18</option>
+                                <option value="kp3">Knowledge Park III</option>
+                                <option value="old">Old City Block</option>
+                                <option value="south">South Extension</option>
+                            </select>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Issue Category & Description</legend>
+                    <div class="grid grid-2" style="margin-top: 12px;">
+                        <div class="form-group">
+                            <label for="c-category">Category *</label>
+                            <select id="c-category" required>
+                                <option value="">-- Select Category --</option>
+                                <option value="road">Roads & Potholes</option>
+                                <option value="water">Water Supply & Leakage</option>
+                                <option value="light">Streetlights & Electrical</option>
+                                <option value="garbage">Garbage & Waste Clearance</option>
+                                <option value="general">General Information Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="c-date">Incident Date</label>
+                            <input type="date" id="c-date">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="c-message">Message / Description *</label>
+                        <textarea id="c-message" rows="5" required placeholder="Describe location details, landmarks, or specific requests..."></textarea>
+                    </div>
+                </fieldset>
+
+                <button type="submit" class="btn btn-primary btn-lg" style="align-self: flex-start;">
+                    Send Message & Generate Ticket
+                </button>
+            </form>
+        </section>
+
+        <!-- DEPARTMENT CONTACT DIRECTORY -->
+        <section id="directory" class="reveal">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="section-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </div>
+                    <div>
+                        <h2>Department Contact Directory</h2>
+                        <p>Direct contact info for municipal divisions</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-3">
+                <article class="card">
+                    <h3>Public Works Department</h3>
+                    <p style="margin-top: 8px;">Road maintenance, drainage, streetlights, and public infrastructure.</p>
+                    <div style="margin-top: 14px; font-size: 0.9rem; color: var(--text-secondary);">
+                        📞 +91 120 555 0144<br>
+                        ✉️ pwd@citycare.example<br>
+                        🕒 Mon-Fri: 09:00 AM - 05:00 PM
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h3>Water Supply & Sewage Board</h3>
+                    <p style="margin-top: 8px;">Water meters, pipeline repairs, sewage, and drinking water quality.</p>
+                    <div style="margin-top: 14px; font-size: 0.9rem; color: var(--text-secondary);">
+                        📞 +91 120 555 0155<br>
+                        ✉️ water@citycare.example<br>
+                        🕒 Mon-Sat: 08:30 AM - 05:30 PM
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h3>Sanitation & Waste Management</h3>
+                    <p style="margin-top: 8px;">Garbage collection, recycling centers, street sweeping, and composting.</p>
+                    <div style="margin-top: 14px; font-size: 0.9rem; color: var(--text-secondary);">
+                        📞 +91 120 555 0166<br>
+                        ✉️ waste@citycare.example<br>
+                        🕒 Mon-Sat: 07:00 AM - 04:00 PM
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="brand-logo" style="color: #ffffff; margin-bottom: 16px;">
+                    <span>CityCare</span>
+                </a>
+                <p>Citizen Services & Public Support Desk. Committed to transparent, fast, and accountable civic governance.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home Portal</a></li>
+                    <li><a href="emergency.html">Emergency Services</a></li>
+                    <li><a href="services.html">Municipal Services</a></li>
+                    <li><a href="transport.html">Public Transport</a></li>
+                    <li><a href="announcements.html">Announcements</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Office Location</h4>
+                <address style="font-style: normal; line-height: 1.6;">
+                    CityCare Public Civic Complex<br>
+                    Sector 18 Administrative Hub<br>
+                    Greater Noida, UP 201308
+                </address>
+            </div>
+            <div class="footer-col">
+                <h4>Citizen Helpline</h4>
+                <p>Toll Free: 1800-555-CITY</p>
+                <p>Support Email: <a href="mailto:helpdesk@citycare.example">helpdesk@citycare.example</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CityCare Support Center. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

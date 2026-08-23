@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public Transport & Transit Hub | CityCare</title>
+    <meta name="description" content="CityCare Public Transport Portal - Live city bus schedules, metro routes, EV charging hubs, and transit pass details.">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+    <!-- SITE HEADER -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="brand-logo">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M3 21h18"></path><path d="M5 21V7l7-4 7 4v14"></path>
+                </svg>
+                <span>CityCare</span>
+                <span class="tag">Portal</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="emergency.html">Emergency</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="transport.html" class="active">Transport</a></li>
+                    <li><a href="announcements.html">Announcements</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" title="Switch Theme">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <a href="#bus-schedule" class="btn btn-primary btn-sm">Find Route</a>
+                <button class="mobile-menu-toggle" aria-expanded="false">&#9776;</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" style="background: linear-gradient(135deg, #0284c7 0%, #1e40af 100%);">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="badge badge-info mb-3" style="background: rgba(255,255,255,0.2); color: #ffffff;">
+                    <span class="status-dot status-pulse" style="background: #38bdf8;"></span> Real-Time Transit Tracking Active
+                </span>
+                <h1>Public Transport & <span>Mobility Hub</span></h1>
+                <p>Check live city bus timetables, metro connecting corridors, parking spot availability, and electric vehicle charging hubs across the city.</p>
+                
+                <div class="hero-search-box">
+                    <input type="text" class="search-input" data-search-target="#busTable tbody tr" placeholder="Search by Route Number (e.g. 101), Origin, or Destination...">
+                    <button type="button">Search Buses</button>
+                </div>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <div class="number">120+</div>
+                    <div class="label">City Buses Active</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number">15 Min</div>
+                    <div class="label">Average Frequency</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number">45</div>
+                    <div class="label">EV Charging Hubs</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- LIVE BUS SCHEDULE TABLE SECTION -->
+        <section id="bus-schedule" class="reveal">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="section-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 17h10M8 12h8M9 7h6"/></svg>
+                    </div>
+                    <div>
+                        <h2>City Bus Schedules & Live Status</h2>
+                        <p>Search routes, first/last bus timings, and frequency</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="table-responsive">
+                <table id="busTable">
+                    <caption>Primary Municipal Bus Routes</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Route No.</th>
+                            <th scope="col">Origin / Terminal</th>
+                            <th scope="col">Destination</th>
+                            <th scope="col">First Bus</th>
+                            <th scope="col">Last Bus</th>
+                            <th scope="col">Frequency</th>
+                            <th scope="col">Real-Time Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row"><span class="route-badge">101</span></th>
+                            <td>City Center Station</td>
+                            <td>Knowledge Park III</td>
+                            <td>06:00 AM</td>
+                            <td>09:00 PM</td>
+                            <td>15 Mins</td>
+                            <td><span class="badge badge-success"><span class="status-dot status-pulse"></span> On Time</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><span class="route-badge">102</span></th>
+                            <td>Railway Terminal</td>
+                            <td>Sector 18 Market</td>
+                            <td>06:30 AM</td>
+                            <td>10:00 PM</td>
+                            <td>20 Mins</td>
+                            <td><span class="badge badge-success"><span class="status-dot status-pulse"></span> On Time</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><span class="route-badge">105</span></th>
+                            <td>Metro Central Junction</td>
+                            <td>Civic Hospital</td>
+                            <td>07:00 AM</td>
+                            <td>08:30 PM</td>
+                            <td>30 Mins</td>
+                            <td><span class="badge badge-warning">5 Min Delay</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><span class="route-badge" style="background: #7c3aed;">201-EX</span></th>
+                            <td>North Suburbs Hub</td>
+                            <td>Tech Park Complex</td>
+                            <td>07:15 AM</td>
+                            <td>07:45 PM</td>
+                            <td>Express (Direct)</td>
+                            <td><span class="badge badge-info">Express Route</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><span class="route-badge">304</span></th>
+                            <td>Old City Bazaar</td>
+                            <td>South Residential Block</td>
+                            <td>06:00 AM</td>
+                            <td>09:30 PM</td>
+                            <td>25 Mins</td>
+                            <td><span class="badge badge-success"><span class="status-dot status-pulse"></span> On Time</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- METRO CONNECTOR & RAPID TRANSIT -->
+        <section id="metro" class="reveal">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="section-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <div>
+                        <h2>Metro Lines & Transit Interchange</h2>
+                        <p>High-speed rapid transit connecting corridors</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-2">
+                <article class="card" style="border-top: 4px solid #2563eb;">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                        <h3>Blue Metro Line (Corridor A)</h3>
+                        <span class="badge badge-info">Operated by City Rail</span>
+                    </div>
+                    <p style="margin-top: 8px;">Connects City Center to Knowledge Park III with 14 elevated stations. Trains available every 6 minutes during peak hours.</p>
+                    <div style="margin-top: 16px; display: flex; justify-content: space-between; font-size: 0.9rem;">
+                        <span>First Train: <strong>05:45 AM</strong></span>
+                        <span>Last Train: <strong>11:00 PM</strong></span>
+                    </div>
+                </article>
+
+                <article class="card" style="border-top: 4px solid #06b6d4;">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                        <h3>Aqua Metro Line (Corridor B)</h3>
+                        <span class="badge badge-success">EV Feeder Shuttle Connected</span>
+                    </div>
+                    <p style="margin-top: 8px;">Connects Sector 18 Commercial Hub to Railway Station Interchange. Features air-conditioned coaches and accessible ramps.</p>
+                    <div style="margin-top: 16px; display: flex; justify-content: space-between; font-size: 0.9rem;">
+                        <span>First Train: 06:00 AM</span>
+                        <span>Last Train: 10:30 PM</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- PARKING & EV CHARGING HUBS -->
+        <section id="parking" class="reveal">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="section-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.5 3C2.1 11.2 2 11.6 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+                    </div>
+                    <div>
+                        <h2>Smart Parking & EV Charging Stations</h2>
+                        <p>Live spot availability in central municipal parking garages</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-3">
+                <article class="card">
+                    <h3>Sector 18 Multi-Level Parking</h3>
+                    <p>Covered 4-level parking garage with automated ticket barriers and 20 fast EV charging ports.</p>
+                    <div style="margin-top: 16px; display: flex; justify-content: space-between; align-items: center;">
+                        <span class="badge badge-success">142 Spots Free</span>
+                        <span style="font-weight: 700; color: var(--primary);">₹20/hr</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h3>Knowledge Park Public Hub</h3>
+                    <p>Open surface parking facility adjacent to City Hospital and university block.</p>
+                    <div style="margin-top: 16px; display: flex; justify-content: space-between; align-items: center;">
+                        <span class="badge badge-warning">28 Spots Free</span>
+                        <span style="font-weight: 700; color: var(--primary);">₹15/hr</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h3>Railway Terminal EV Plaza</h3>
+                    <p>Dedicated 24/7 fast DC electric vehicle charging hub supporting all standard EV plugs.</p>
+                    <div style="margin-top: 16px; display: flex; justify-content: space-between; align-items: center;">
+                        <span class="badge badge-info">8 Chargers Free</span>
+                        <span style="font-weight: 700; color: var(--primary);">₹12/kWh</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="brand-logo" style="color: #ffffff; margin-bottom: 16px;">
+                    <span>CityCare</span>
+                </a>
+                <p>Public Transport & Urban Mobility Division. Empowering citizens with accessible, punctual, and green transportation services.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Transit Links</h4>
+                <ul>
+                    <li><a href="#bus-schedule">City Bus Schedule</a></li>
+                    <li><a href="#metro">Metro Line Maps</a></li>
+                    <li><a href="#parking">EV Charging Hubs</a></li>
+                    <li><a href="#parking">Smart Parking Finder</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Home Portal</a></li>
+                    <li><a href="emergency.html">Emergency Services</a></li>
+                    <li><a href="services.html">Municipal Services</a></li>
+                    <li><a href="announcements.html">Announcements</a></li>
+                    <li><a href="contact.html">Contact Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Transit Control Desk</h4>
+                <p>Hotline: +91 120 555 0155</p>
+                <p>Email: <a href="mailto:transit@citycare.example">transit@citycare.example</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CityCare Transport Department. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

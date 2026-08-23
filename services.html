@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Municipal Services & Online Applications | CityCare</title>
+    <meta name="description" content="Explore and apply online for CityCare municipal services including birth/death certificates, property tax payment, water connections, and business permits.">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+    <!-- SITE HEADER -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="brand-logo">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M3 21h18"></path><path d="M5 21V7l7-4 7 4v14"></path>
+                </svg>
+                <span>CityCare</span>
+                <span class="tag">Portal</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="emergency.html">Emergency</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="transport.html">Transport</a></li>
+                    <li><a href="announcements.html">Announcements</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" title="Switch Theme">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <a href="#request-form" class="btn btn-primary btn-sm">Apply Online</a>
+                <button class="mobile-menu-toggle" aria-expanded="false">&#9776;</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" style="background: linear-gradient(135deg, #0f172a 0%, #1e40af 100%);">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="badge badge-info mb-3">Online E-Governance Services</span>
+                <h1>Municipal Services <span>Catalog</span></h1>
+                <p>Apply for official certificates, pay property taxes, request utility connections, and track application progress online without visiting city hall.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN SERVICES CATALOG -->
+    <main>
+
+        <!-- FILTER BAR -->
+        <section class="reveal" style="padding: 20px 32px;">
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <span style="font-weight: 600; font-size: 0.9rem; color: var(--text-secondary);">Filter Category:</span>
+                    <button class="filter-btn active" data-filter="all">All Services</button>
+                    <button class="filter-btn" data-filter="certificates">Certificates</button>
+                    <button class="filter-btn" data-filter="tax">Taxes & Revenue</button>
+                    <button class="filter-btn" data-filter="utilities">Utilities & Water</button>
+                    <button class="filter-btn" data-filter="permits">Permits & Licenses</button>
+                </div>
+                <div style="min-width: 240px;">
+                    <input type="text" class="search-input" data-search-target=".service-card-item" placeholder="Search service name...">
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES GRID -->
+        <section id="services-grid" class="reveal">
+            <div class="grid grid-3">
+
+                <!-- Service Item 1 -->
+                <article class="card service-card-item" data-category="certificates">
+                    <div class="service-card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                    </div>
+                    <h3>Birth Certificate Issuance</h3>
+                    <p>Apply for a new birth registration certificate or request official certified copies for school/passport verification.</p>
+                    <div class="service-meta">
+                        <span>Fee: ₹50</span>
+                        <span>Timeline: 3 Days</span>
+                        <a href="#request-form" class="btn btn-sm btn-primary">Apply Online</a>
+                    </div>
+                </article>
+
+                <!-- Service Item 2 -->
+                <article class="card service-card-item" data-category="certificates">
+                    <div class="service-card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg>
+                    </div>
+                    <h3>Death Registration Certificate</h3>
+                    <p>Official registration of death records and issuance of municipal legal certificates.</p>
+                    <div class="service-meta">
+                        <span>Fee: ₹50</span>
+                        <span>Timeline: 2 Days</span>
+                        <a href="#request-form" class="btn btn-sm btn-primary">Apply Online</a>
+                    </div>
+                </article>
+
+                <!-- Service Item 3 -->
+                <article class="card service-card-item" data-category="tax">
+                    <div class="service-card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <h3>Annual Property Tax Payment</h3>
+                    <p>Pay residential or commercial property tax online with instant digital payment receipts and rebate discounts.</p>
+                    <div class="service-meta">
+                        <span>5% Rebate Active</span>
+                        <a href="#tax-calculator" class="btn btn-sm btn-primary">Calculate & Pay</a>
+                    </div>
+                </article>
+
+                <!-- Service Item 4 -->
+                <article class="card service-card-item" data-category="utilities">
+                    <div class="service-card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                    </div>
+                    <h3>New Water Connection Request</h3>
+                    <p>Apply for domestic or commercial municipal water supply pipeline installation and meter setup.</p>
+                    <div class="service-meta">
+                        <span>Fee: ₹1,200</span>
+                        <span>Timeline: 7 Days</span>
+                        <a href="#request-form" class="btn btn-sm btn-primary">Apply Online</a>
+                    </div>
+                </article>
+
+                <!-- Service Item 5 -->
+                <article class="card service-card-item" data-category="permits">
+                    <div class="service-card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    </div>
+                    <h3>Trade & Business License</h3>
+                    <p>Issuance and renewal of municipal trade permits for shops, commercial establishments, and restaurants.</p>
+                    <div class="service-meta">
+                        <span>Annual Renewal</span>
+                        <a href="#request-form" class="btn btn-sm btn-primary">Apply Online</a>
+                    </div>
+                </article>
+
+                <!-- Service Item 6 -->
+                <article class="card service-card-item" data-category="permits">
+                    <div class="service-card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                    </div>
+                    <h3>Building Plan Sanction Approval</h3>
+                    <p>Architectural plan review, safety clearance, and building permit approval for residential construction.</p>
+                    <div class="service-meta">
+                        <span>Official Inspection</span>
+                        <a href="#request-form" class="btn btn-sm btn-primary">Apply Online</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- INTERACTIVE PROPERTY TAX CALCULATOR WIDGET -->
+        <section id="tax-calculator" class="reveal">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="section-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="18"/><path d="M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M8 18h.01M12 18h.01"/></svg>
+                    </div>
+                    <div>
+                        <h2>Interactive Property Tax Estimator</h2>
+                        <p>Calculate your estimated annual property dues in seconds</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-2">
+                <form id="taxCalcForm">
+                    <div class="form-group">
+                        <label for="prop-type">Property Category</label>
+                        <select id="prop-type" required>
+                            <option value="15">Residential Apartment / House (₹15/sq.ft)</option>
+                            <option value="25">Commercial Store / Office (₹25/sq.ft)</option>
+                            <option value="35">Industrial Warehouse (₹35/sq.ft)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="prop-area">Total Carpet Area (sq. ft.)</label>
+                        <input type="number" id="prop-area" value="1000" min="100" max="50000" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="prop-zone">Zone Category</label>
+                        <select id="prop-zone">
+                            <option value="1.2">Zone A - Central Business District</option>
+                            <option value="1.0" selected>Zone B - Residential Core</option>
+                            <option value="0.8">Zone C - Suburban Outskirts</option>
+                        </select>
+                    </div>
+                </form>
+
+                <div class="card" style="background: var(--primary-light); justify-content: center; align-items: center; text-align: center; border-color: var(--primary);">
+                    <h4 style="font-size: 1rem; color: var(--text-secondary);">Estimated Annual Tax</h4>
+                    <div id="tax-result" style="font-size: 2.5rem; font-weight: 800; color: var(--primary); font-family: var(--font-heading); margin: 12px 0;">
+                        ₹15,000
+                    </div>
+                    <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 16px;">Includes 5% early-bird digital payment rebate</p>
+                    <button type="button" class="btn btn-primary" onclick="alert('Redirecting to payment gateway...')">Proceed to Pay Dues</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ONLINE APPLICATION REQUEST FORM -->
+        <section id="request-form" class="reveal">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="section-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                    </div>
+                    <div>
+                        <h2>Submit Service Application</h2>
+                        <p>Fill out citizen information to start processing</p>
+                    </div>
+                </div>
+            </div>
+
+            <form id="serviceAppForm">
+                <div class="grid grid-2">
+                    <div class="form-group">
+                        <label for="app-name">Applicant Name *</label>
+                        <input type="text" id="app-name" required placeholder="Full Legal Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="app-phone">Mobile Number *</label>
+                        <input type="text" id="app-phone" required placeholder="10-digit mobile number">
+                    </div>
+                </div>
+
+                <div class="grid grid-2">
+                    <div class="form-group">
+                        <label for="app-service">Select Requested Service *</label>
+                        <select id="app-service" required>
+                            <option value="">-- Choose Service --</option>
+                            <option value="birth">Birth Certificate</option>
+                            <option value="death">Death Registration</option>
+                            <option value="water">New Water Connection</option>
+                            <option value="trade">Trade License Renewal</option>
+                            <option value="building">Building Plan Clearance</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="app-id">Identity Document Type</label>
+                        <select id="app-id">
+                            <option value="aadhaar">Aadhaar Card</option>
+                            <option value="voter">Voter ID</option>
+                            <option value="passport">Passport</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg" style="align-self: flex-start;">
+                    Submit Application
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="brand-logo" style="color: #ffffff; margin-bottom: 16px;">
+                    <span>CityCare</span>
+                </a>
+                <p>Digital E-Governance Services Portal for all municipal applications, certificates, and local tax payments.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Service Links</h4>
+                <ul>
+                    <li><a href="services.html">Birth Certificates</a></li>
+                    <li><a href="services.html">Property Tax Payment</a></li>
+                    <li><a href="services.html">Water Supply Bills</a></li>
+                    <li><a href="services.html">Trade Permits</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Home Portal</a></li>
+                    <li><a href="emergency.html">Emergency Services</a></li>
+                    <li><a href="transport.html">Public Transport</a></li>
+                    <li><a href="announcements.html">Announcements</a></li>
+                    <li><a href="contact.html">Contact Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Helpdesk</h4>
+                <p>Email: <a href="mailto:services@citycare.example">services@citycare.example</a></p>
+                <p>Phone: +91 120 555 0100</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CityCare E-Services. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple inline script for instant property tax dynamic calculation
+        const areaInput = document.getElementById('prop-area');
+        const typeSelect = document.getElementById('prop-type');
+        const zoneSelect = document.getElementById('prop-zone');
+        const resultDisplay = document.getElementById('tax-result');
+
+        function calcTax() {
+            if (!areaInput || !resultDisplay) return;
+            const area = parseFloat(areaInput.value) || 0;
+            const rate = parseFloat(typeSelect.value) || 15;
+            const zone = parseFloat(zoneSelect.value) || 1.0;
+            const total = Math.round(area * rate * zone);
+            resultDisplay.innerText = '₹' + total.toLocaleString('en-IN');
+        }
+
+        if (areaInput && typeSelect && zoneSelect) {
+            areaInput.addEventListener('input', calcTax);
+            typeSelect.addEventListener('change', calcTax);
+            zoneSelect.addEventListener('change', calcTax);
+        }
+    </script>
+</body>
+</html>

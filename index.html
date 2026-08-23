@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CityCare | Public Service Portal & Civic Hub</title>
+    <meta name="description" content="CityCare Public Service Portal - Your central platform for emergency assistance, civic services, public transport schedules, municipal announcements, and issue reporting.">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+    <!-- SITE HEADER & NAVIGATION -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="brand-logo">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 21h18"></path>
+                    <path d="M5 21V7l7-4 7 4v14"></path>
+                    <path d="M9 18h6"></path>
+                    <path d="M9 14h6"></path>
+                    <path d="M9 10h6"></path>
+                </svg>
+                <span>CityCare</span>
+                <span class="tag">Portal</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="emergency.html">Emergency</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="transport.html">Transport</a></li>
+                    <li><a href="announcements.html">Announcements</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" title="Switch Theme" aria-label="Toggle dark/light mode">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <a href="#Issues" class="btn btn-primary btn-sm" data-open-modal="issueModal">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    Report Issue
+                </a>
+                <button class="mobile-menu-toggle" aria-label="Open mobile menu" aria-expanded="false">&#9776;</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="badge badge-info mb-3">
+                    <span class="status-dot status-pulse"></span> 24/7 Civic Helpline Active
+                </span>
+                <h1>Empowering Citizens with <span>Smart Services</span></h1>
+                <p>Access emergency hotlines, municipal services, public transit schedules, and report city issues in one seamless portal.</p>
+                
+                <div class="hero-search-box">
+                    <input type="text" class="search-input" data-search-target=".service-card, tr" placeholder="Search services, bus routes, or emergency help...">
+                    <button type="button">Search</button>
+                </div>
+
+                <div class="hero-badge-list">
+                    <span>Popular:</span>
+                    <a href="emergency.html">Emergency 112</a>
+                    <a href="transport.html">Bus 101 Schedule</a>
+                    <a href="services.html">Property Tax</a>
+                    <a href="announcements.html">Road Notices</a>
+                </div>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <div class="number">24/7</div>
+                    <div class="label">Emergency Support</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number">120+</div>
+                    <div class="label">Transit Routes</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number">98%</div>
+                    <div class="label">Issue Resolution</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT AREA -->
+    <main id="main-content">
+
+        <!-- EMERGENCY HOTLINES SECTION -->
+        <section id="emergency" class="reveal">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="section-icon" style="background: var(--danger-light); color: var(--danger);">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    </div>
+                    <div>
+                        <h2>Emergency Information & Hotlines</h2>
+                        <p>Immediate 24/7 emergency response services</p>
+                    </div>
+                </div>
+                <a href="emergency.html" class="btn btn-outline btn-sm">View All Helplines &rarr;</a>
+            </div>
+
+            <div class="grid grid-3 emergency-grid">
+                <article class="card emergency-card">
+                    <div>
+                        <h3>
+                            Police Helpline
+                            <span class="badge badge-danger">24/7 Toll Free</span>
+                        </h3>
+                        <p>For immediate law enforcement assistance, crime reporting, or urgent safety concerns.</p>
+                        <div class="emergency-number">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            112 / 100
+                        </div>
+                    </div>
+                    <a href="tel:112" class="btn btn-danger btn-sm">Call Police Now</a>
+                </article>
+
+                <article class="card emergency-card">
+                    <div>
+                        <h3>
+                            Fire Department
+                            <span class="badge badge-danger">24/7 Express</span>
+                        </h3>
+                        <p>For fire emergencies, building rescue, hazard control, and chemical spill alerts.</p>
+                        <div class="emergency-number">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 3.5z"/></svg>
+                            101 / 112
+                        </div>
+                    </div>
+                    <a href="tel:101" class="btn btn-danger btn-sm">Call Fire Brigade</a>
+                </article>
+
+                <article class="card emergency-card">
+                    <div>
+                        <h3>
+                            Medical Emergency
+                            <span class="badge badge-danger">Ambulance</span>
+                        </h3>
+                        <p>Urgent medical triage, ambulance dispatch, and trauma response hotline.</p>
+                        <div class="emergency-number">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49 0 2.87.47 4 1.26V8c0-1.1-.9-2-2-2h-4V3c0-.55-.45-1-1-1H8c-.55 0-1 .45-1 1v3H3c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h4.26c-.16-.64-.26-1.31-.26-2 0-4.42 3.58-8 8-8z"/><polygon points="12,6 10,6 10,9 7,9 7,11 10,11 10,14 12,14 12,11 15,11 15,9 12,9"/></svg>
+                            102 / 108
+                        </div>
+                    </div>
+                    <a href="tel:102" class="btn btn-danger btn-sm">Call Ambulance</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- CIVIC SERVICES OVERVIEW -->
+        <section id="services-overview" class="reveal">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="section-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    </div>
+                    <div>
+                        <h2>Popular Municipal Services</h2>
+                        <p>Fast-track online applications, certificates, and bill payments</p>
+                    </div>
+                </div>
+                <a href="services.html" class="btn btn-outline btn-sm">Browse All Services &rarr;</a>
+            </div>
+
+            <div class="grid grid-4">
+                <article class="card service-card">
+                    <div class="service-card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                    </div>
+                    <h3>Birth & Death Certificate</h3>
+                    <p>Apply for official vital records and track application status online.</p>
+                    <div class="service-meta">
+                        <span>Processing: 3 Days</span>
+                        <a href="services.html" class="btn btn-sm btn-outline">Apply &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card service-card">
+                    <div class="service-card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <h3>Property Tax Portal</h3>
+                    <p>Calculate annual property dues, view payment history, and download receipts.</p>
+                    <div class="service-meta">
+                        <span>Instant Receipt</span>
+                        <a href="services.html" class="btn btn-sm btn-outline">Pay Tax &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card service-card">
+                    <div class="service-card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                    </div>
+                    <h3>Water Supply & Bills</h3>
+                    <p>Check water consumption charges, request new connections, or report leaks.</p>
+                    <div class="service-meta">
+                        <span>Online Billing</span>
+                        <a href="services.html" class="btn btn-sm btn-outline">Manage &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card service-card">
+                    <div class="service-card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                    </div>
+                    <h3>Waste & Recycling</h3>
+                    <p>Schedule bulky waste pickup, report missed garbage runs, or view bin maps.</p>
+                    <div class="service-meta">
+                        <span>Daily Pickup</span>
+                        <a href="services.html" class="btn btn-sm btn-outline">Schedule &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- IMPORTANT LOCATIONS SECTION -->
+        <section id="Important-Location" class="reveal">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="section-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <div>
+                        <h2>Important City Locations</h2>
+                        <p>Key public offices, emergency care facilities, and transit hubs</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-2">
+                <article class="card">
+                    <h3>City General Hospital</h3>
+                    <p style="margin-top: 8px;">24/7 Trauma Care, Emergency Ward, OPD Services, and Diagnostic Center.</p>
+                    <address style="margin-top: 12px; font-style: normal; color: var(--text-secondary);">
+                        📍 Main Boulevard Road, Knowledge Park III,<br>
+                        Greater Noida, Uttar Pradesh 201306<br>
+                        📞 Phone: +91 120 555 0199
+                    </address>
+                    <div style="margin-top: 16px;">
+                        <span class="badge badge-success">Open 24 Hours</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h3>Central Police Headquarters</h3>
+                    <p style="margin-top: 8px;">District Headquarters, Citizen Cell, Passport Verification, and Helpdesk.</p>
+                    <address style="margin-top: 12px; font-style: normal; color: var(--text-secondary);">
+                        📍 Sector 18 Administrative Block,<br>
+                        Greater Noida, Uttar Pradesh 201308<br>
+                        📞 Phone: +91 120 555 0112
+                    </address>
+                    <div style="margin-top: 16px;">
+                        <span class="badge badge-success">Open 24 Hours</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- LATEST ANNOUNCEMENTS SECTION -->
+        <section id="Announcements" class="reveal">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="section-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                    </div>
+                    <div>
+                        <h2>Latest Public Announcements</h2>
+                        <p>Official news, advisory notices, and community updates</p>
+                    </div>
+                </div>
+                <a href="announcements.html" class="btn btn-outline btn-sm">View All Bulletins &rarr;</a>
+            </div>
+
+            <div class="grid grid-2">
+                <article class="card">
+                    <div>
+                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px;">
+                            <span class="badge badge-warning">Road Advisory</span>
+                            <time datetime="2026-08-20" style="font-size: 0.85rem; color: var(--text-muted);">August 20, 2026</time>
+                        </div>
+                        <h3>Knowledge Park Corridor Road Maintenance</h3>
+                        <p>Resurfacing work scheduled between 10:00 PM and 5:00 AM. Alternative detours are posted along Route 101.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div>
+                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px;">
+                            <span class="badge badge-info">Utility Notice</span>
+                            <time datetime="2026-08-22" style="font-size: 0.85rem; color: var(--text-muted);">August 22, 2026</time>
+                        </div>
+                        <h3>Scheduled Water Supply Maintenance</h3>
+                        <p>System cleaning in Sector 18 and surrounding residential sectors on Sunday morning from 6:00 AM to 10:00 AM.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- PUBLIC TRANSPORT SECTION -->
+        <section id="Transport" class="reveal">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="section-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 17h10M8 12h8M9 7h6"/></svg>
+                    </div>
+                    <div>
+                        <h2>City Bus Schedule</h2>
+                        <p>Real-time transit information and primary bus routes</p>
+                    </div>
+                </div>
+                <a href="transport.html" class="btn btn-outline btn-sm">Full Transport Hub &rarr;</a>
+            </div>
+
+            <div class="table-responsive">
+                <table>
+                    <caption>Daily City Bus Departures</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Route</th>
+                            <th scope="col">Origin</th>
+                            <th scope="col">Destination</th>
+                            <th scope="col">First Bus</th>
+                            <th scope="col">Last Bus</th>
+                            <th scope="col">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row"><span class="route-badge">101</span></th>
+                            <td>City Center Station</td>
+                            <td>Knowledge Park III</td>
+                            <td>06:00 AM</td>
+                            <td>09:00 PM</td>
+                            <td><span class="badge badge-success"><span class="status-dot status-pulse"></span> On Time</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><span class="route-badge">102</span></th>
+                            <td>Railway Terminal</td>
+                            <td>Sector 18 Market</td>
+                            <td>06:30 AM</td>
+                            <td>10:00 PM</td>
+                            <td><span class="badge badge-success"><span class="status-dot status-pulse"></span> On Time</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><span class="route-badge">105</span></th>
+                            <td>Metro Junction</td>
+                            <td>Civic Hospital</td>
+                            <td>07:00 AM</td>
+                            <td>08:30 PM</td>
+                            <td><span class="badge badge-warning">5 Min Delay</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- SAFETY GUIDELINES SECTION -->
+        <section id="Emergency-Safety-Guidelines" class="reveal">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="section-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <div>
+                        <h2>Emergency Safety Protocol</h2>
+                        <p>Essential steps to take during critical incidents</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-3">
+                <div class="card">
+                    <div style="font-size: 2rem; font-weight: 800; color: var(--primary);">01</div>
+                    <h4>Stay Calm & Assess</h4>
+                    <p>Keep composed, assess immediate surroundings for physical danger, and identify safe exits.</p>
+                </div>
+                <div class="card">
+                    <div style="font-size: 2rem; font-weight: 800; color: var(--primary);">02</div>
+                    <h4>Dial Emergency Helpline</h4>
+                    <p>Call 112 immediately. State your exact address, landmark, and the nature of assistance needed.</p>
+                </div>
+                <div class="card">
+                    <div style="font-size: 2rem; font-weight: 800; color: var(--primary);">03</div>
+                    <h4>Follow Officer Instructions</h4>
+                    <p>Remain on the line with dispatch officers and adhere strictly to guidance until responders arrive.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section id="FAQ" class="reveal">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="section-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    </div>
+                    <div>
+                        <h2>Frequently Asked Questions</h2>
+                        <p>Quick answers to common citizen inquiries</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-list">
+                <details>
+                    <summary>How do I report a road pothole or streetlight failure?</summary>
+                    <p>You can file an official complaint via the <a href="#Issues">Report an Issue form</a> on this portal or use the CityCare mobile app. You will receive an automated tracking ID for real-time progress updates.</p>
+                </details>
+
+                <details>
+                    <summary>Where can I verify bus routes and live timetables?</summary>
+                    <p>Visit our dedicated <a href="transport.html">Public Transport section</a> to view interactive timetables, route maps, and real-time arrival estimates.</p>
+                </details>
+
+                <details>
+                    <summary>What documents are needed for birth certificate registration?</summary>
+                    <p>You need the hospital discharge summary, parent identity proofs (Aadhaar/Voter ID), and address proof. Submit them online via the <a href="services.html">Civic Services Portal</a>.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- REPORT ISSUE SECTION -->
+        <section id="Issues" class="reveal">
+            <div class="section-header">
+                <div class="section-title">
+                    <div class="section-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                    </div>
+                    <div>
+                        <h2>Report a City Issue</h2>
+                        <p>Help us improve our community by reporting infrastructure or service issues</p>
+                    </div>
+                </div>
+            </div>
+
+            <form id="publicIssueForm">
+                <fieldset>
+                    <legend>Citizen Details</legend>
+                    <div class="grid grid-2" style="margin-top: 12px;">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" placeholder="e.g. Rahul Sharma" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="e.g. rahul@example.com" required>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Complaint Information</legend>
+                    <div class="grid grid-2" style="margin-top: 12px;">
+                        <div class="form-group">
+                            <label for="category">Issue Category *</label>
+                            <select id="category" name="category" required>
+                                <option value="">-- Select Category --</option>
+                                <option value="road">Road Maintenance / Pothole</option>
+                                <option value="street-light">Broken Streetlight</option>
+                                <option value="water">Water Supply / Drainage</option>
+                                <option value="garbage">Garbage / Waste Overflow</option>
+                                <option value="traffic">Traffic Signal Malfunction</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Date Incident Observed</label>
+                            <input type="date" id="date" name="date">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="description">Detailed Description *</label>
+                        <textarea id="description" name="description" rows="4" placeholder="Provide location landmarks, specifics of the damage, or context..." required></textarea>
+                    </div>
+                </fieldset>
+
+                <button type="submit" class="btn btn-primary btn-lg" style="align-self: flex-start;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    Submit Official Complaint
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- ISSUE REPORTING POPUP MODAL -->
+    <div id="issueModal" class="modal">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h3>Quick Civic Issue Report</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="modalIssueForm">
+                    <div class="form-group">
+                        <label for="modal-name">Name</label>
+                        <input type="text" id="modal-name" required placeholder="Your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="modal-email">Email</label>
+                        <input type="email" id="modal-email" required placeholder="your.email@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="modal-cat">Issue Category</label>
+                        <select id="modal-cat" required>
+                            <option value="road">Road Damage</option>
+                            <option value="light">Street Light</option>
+                            <option value="water">Water Supply</option>
+                            <option value="garbage">Waste Management</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="modal-desc">Description</label>
+                        <textarea id="modal-desc" rows="3" required placeholder="Describe location and issue details..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Complaint Ref</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- QUICK LINKS ASIDE -->
+    <aside id="Quick-Links" style="max-width: 1280px; margin: 0 auto 40px; padding: 0 24px;">
+        <div style="background: var(--bg-subtle); padding: 24px; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px;">
+            <div>
+                <h4 style="font-size: 1.1rem; color: var(--text-primary);">Need Fast Access to Essential Portals?</h4>
+                <p style="font-size: 0.9rem;">Explore quick links for urgent emergency response, transit maps, and civic records.</p>
+            </div>
+            <div style="display: flex; gap: 12px;">
+                <a href="emergency.html" class="btn btn-danger btn-sm">Emergency Hotlines</a>
+                <a href="transport.html" class="btn btn-outline btn-sm">Bus Timetables</a>
+                <a href="services.html" class="btn btn-outline btn-sm">Govt Certificates</a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- FOOTER -->
+    <footer id="footer" class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="brand-logo" style="color: #ffffff; margin-bottom: 16px;">
+                    <span>CityCare</span>
+                </a>
+                <p>CityCare Public Service Portal is the official digital gateway for citizens to access municipal services, stay informed with public announcements, and report community issues.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Home Portal</a></li>
+                    <li><a href="emergency.html">Emergency Services</a></li>
+                    <li><a href="services.html">Municipal Services</a></li>
+                    <li><a href="transport.html">Public Transport</a></li>
+                    <li><a href="announcements.html">Public Bulletins</a></li>
+                    <li><a href="contact.html">Contact Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Emergency Helplines</h4>
+                <ul>
+                    <li>Police: <strong>112 / 100</strong></li>
+                    <li>Fire Brigade: <strong>101</strong></li>
+                    <li>Ambulance: <strong>102 / 108</strong></li>
+                    <li>Disaster Management: <strong>1077</strong></li>
+                    <li>Women Helpline: <strong>1091</strong></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Office</h4>
+                <address style="font-style: normal; line-height: 1.6;">
+                    CityCare Information Center<br>
+                    Knowledge Park Administrative Block<br>
+                    Greater Noida, UP 201306<br><br>
+                    Email: <a href="mailto:info@citycare.example">info@citycare.example</a>
+                </address>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CityCare Civic Portal. All rights reserved.</p>
+            <p>Designed with Modern CSS Animations & Accessibility Standards.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public Announcements & Bulletins | CityCare</title>
+    <meta name="description" content="Stay updated with official municipal announcements, road maintenance notices, utility advisories, and civic events in CityCare.">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+    <!-- SITE HEADER -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="brand-logo">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M3 21h18"></path><path d="M5 21V7l7-4 7 4v14"></path>
+                </svg>
+                <span>CityCare</span>
+                <span class="tag">Portal</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="emergency.html">Emergency</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="transport.html">Transport</a></li>
+                    <li><a href="announcements.html" class="active">Announcements</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" title="Switch Theme">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <a href="#subscribe" class="btn btn-primary btn-sm">Subscribe Alerts</a>
+                <button class="mobile-menu-toggle" aria-expanded="false">&#9776;</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" style="background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="badge badge-info mb-3">Official Press Releases & Notices</span>
+                <h1>Public Announcements & <span>Bulletins</span></h1>
+                <p>Stay informed with official municipal advisories, emergency updates, scheduled maintenance work, and community civic events.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- FILTER & SEARCH BAR -->
+        <section class="reveal" style="padding: 20px 32px;">
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <span style="font-weight: 600; font-size: 0.9rem; color: var(--text-secondary);">Filter Category:</span>
+                    <button class="filter-btn active" data-filter="all">All Bulletins</button>
+                    <button class="filter-btn" data-filter="road">Road & Traffic</button>
+                    <button class="filter-btn" data-filter="utility">Utilities</button>
+                    <button class="filter-btn" data-filter="event">Civic Events</button>
+                    <button class="filter-btn" data-filter="health">Health & Environment</button>
+                </div>
+                <div style="min-width: 240px;">
+                    <input type="text" class="search-input" data-search-target=".announcement-card" placeholder="Search notices by keyword...">
+                </div>
+            </div>
+        </section>
+
+        <!-- ANNOUNCEMENTS FEED -->
+        <section id="bulletin-list" class="reveal">
+            <div class="grid grid-2">
+
+                <!-- Notice Item 1 -->
+                <article class="card announcement-card" data-category="road">
+                    <div>
+                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px;">
+                            <span class="badge badge-warning">Road Maintenance</span>
+                            <time datetime="2026-08-20" style="font-size: 0.85rem; color: var(--text-muted);">Published: Aug 20, 2026</time>
+                        </div>
+                        <h3>Knowledge Park Corridor Road Maintenance Work</h3>
+                        <p style="margin-top: 8px; line-height: 1.7;">
+                            The Public Works Department will execute asphalt resurfacing and lane marking work along Knowledge Park Main Corridor from August 24 to August 28, 2026.
+                            Night work will take place between 10:00 PM and 05:00 AM. Motorists are advised to use alternative detours via Expressway Connector.
+                        </p>
+                    </div>
+                    <div style="margin-top: 20px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-color); padding-top: 14px;">
+                        <span style="font-size: 0.85rem; color: var(--text-muted);">Issued by: Public Works Dept</span>
+                        <a href="javascript:void(0)" onclick="alert('Downloading PDF Advisory Notice...')" class="btn btn-sm btn-outline">PDF Circular 📄</a>
+                    </div>
+                </article>
+
+                <!-- Notice Item 2 -->
+                <article class="card announcement-card" data-category="utility">
+                    <div>
+                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px;">
+                            <span class="badge badge-info">Water Supply Advisory</span>
+                            <time datetime="2026-08-22" style="font-size: 0.85rem; color: var(--text-muted);">Published: Aug 22, 2026</time>
+                        </div>
+                        <h3>Scheduled System Cleaning & Water Tank Flush</h3>
+                        <p style="margin-top: 8px; line-height: 1.7;">
+                            Annual water reservoir flushing and pipe maintenance will occur on Sunday morning in Sector 18 and surrounding residential sectors.
+                            Supply pressure may be reduced between 06:00 AM and 10:00 AM. Residents are requested to store adequate water in advance.
+                        </p>
+                    </div>
+                    <div style="margin-top: 20px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-color); padding-top: 14px;">
+                        <span style="font-size: 0.85rem; color: var(--text-muted);">Issued by: Water Supply Board</span>
+                        <a href="javascript:void(0)" onclick="alert('Downloading PDF Advisory Notice...')" class="btn btn-sm btn-outline">PDF Circular 📄</a>
+                    </div>
+                </article>
+
+                <!-- Notice Item 3 -->
+                <article class="card announcement-card" data-category="event">
+                    <div>
+                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px;">
+                            <span class="badge badge-success">Community Event</span>
+                            <time datetime="2026-08-23" style="font-size: 0.85rem; color: var(--text-muted);">Published: Aug 23, 2026</time>
+                        </div>
+                        <h3>Annual City Green Plantation & Clean Drive</h3>
+                        <p style="margin-top: 8px; line-height: 1.7;">
+                            Join the Municipal Corporation and local neighborhood groups for the Annual Green Drive at Central Park. Free saplings, recycling workshops, and citizen awards will be distributed.
+                        </p>
+                    </div>
+                    <div style="margin-top: 20px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-color); padding-top: 14px;">
+                        <span style="font-size: 0.85rem; color: var(--text-muted);">Date: Sat, Aug 29 • 08:00 AM</span>
+                        <a href="javascript:void(0)" onclick="alert('Registered for event!')" class="btn btn-sm btn-primary">RSVP Free</a>
+                    </div>
+                </article>
+
+                <!-- Notice Item 4 -->
+                <article class="card announcement-card" data-category="health">
+                    <div>
+                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px;">
+                            <span class="badge badge-danger">Monsoon Health Advisory</span>
+                            <time datetime="2026-08-18" style="font-size: 0.85rem; color: var(--text-muted);">Published: Aug 18, 2026</time>
+                        </div>
+                        <h3>Vector Control & Stagnant Water Prevention Guidelines</h3>
+                        <p style="margin-top: 8px; line-height: 1.7;">
+                            Health Department teams are initiating mosquito anti-larval fogging drives across all wards. Citizens are requested to clear stagnant water from coolers, pots, and outdoor containers.
+                        </p>
+                    </div>
+                    <div style="margin-top: 20px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-color); padding-top: 14px;">
+                        <span style="font-size: 0.85rem; color: var(--text-muted);">Issued by: Health Department</span>
+                        <a href="javascript:void(0)" onclick="alert('Downloading Health Safety Guide...')" class="btn btn-sm btn-outline">Safety Guide 📄</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SUBSCRIBE TO ALERTS SECTION -->
+        <section id="subscribe" class="reveal" style="background: var(--primary-light); border-color: var(--primary);">
+            <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+                <h3 style="font-size: 1.5rem; color: var(--primary); margin-bottom: 8px;">Subscribe to Direct Civic Alerts</h3>
+                <p style="margin-bottom: 24px; color: var(--text-secondary);">Receive urgent traffic advisories, emergency alerts, and municipal press releases directly in your email inbox.</p>
+                <form id="subscribeForm" style="display: flex; gap: 12px; flex-direction: row;">
+                    <input type="email" placeholder="Enter your email address..." required style="flex: 1;">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="brand-logo" style="color: #ffffff; margin-bottom: 16px;">
+                    <span>CityCare</span>
+                </a>
+                <p>Public Information & Press Relations Office. Providing verified, timely announcements for city residents.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Home Portal</a></li>
+                    <li><a href="emergency.html">Emergency Services</a></li>
+                    <li><a href="services.html">Municipal Services</a></li>
+                    <li><a href="transport.html">Public Transport</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <ul>
+                    <li>Road & Traffic Notices</li>
+                    <li>Water & Energy Bulletins</li>
+                    <li>Civic Events & Drives</li>
+                    <li>Health & Environment</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Press Contact</h4>
+                <p>Email: <a href="mailto:press@citycare.example">press@citycare.example</a></p>
+                <p>Media Desk: +91 120 555 0188</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CityCare Information Bureau. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
